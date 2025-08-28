@@ -1734,3 +1734,16 @@ footer .phone a {
 .category-tag a:hover {
   color: var(--theme-secondary) !important;
 }
+
+
+
+.custom-search-btn {
+  background-color: #bc5c3c;
+  color: white;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.custom-search-btn:hover {
+  background-color: #a94c30; /* slightly darker on hover */
+}
